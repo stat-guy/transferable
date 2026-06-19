@@ -1,0 +1,11 @@
+# Rust build artifacts
+/wiki-cli/target
+target/
+
+# OS junk
+.DS_Store
+
+# Agent harness / local config (do not publish)
+.entire/
+.codex/
+.gemini/
